@@ -1,0 +1,58 @@
+{
+  "format": "roboracer-post/1",
+  "created": "2026-12-16T19:15:13.839Z",
+  "post": {
+    "slug": "teaching-an-f1tenth-car-to-drift",
+    "label": "Guest post",
+    "title": "Teaching an F1TENTH Car to Drift",
+    "date": "2026-12-16",
+    "date_display": "Dec 16, 2026",
+    "author": {
+      "name": "Zhichao Di, Amy Pajak, Jason Luo, Zhihan Wang",
+      "url": "https://www.youtube.com/@Ling-i2j",
+      "role": "Team 2",
+      "affiliation": "University of Pennsylvania"
+    },
+    "cover": {
+      "src": "/media/news/news-teaching-an-f1tenth-car-to-drift-cover.webp",
+      "width": 1600,
+      "height": 1416,
+      "alt": "Team members Zhihan Wang, Amy Pajak and Zhichao Di",
+      "caption": "Team 2 celebrating completing the final race and project"
+    },
+    "body": "posts/teaching-an-f1tenth-car-to-drift.md",
+    "credit": null,
+    "media": {
+      "youtube:C73NPrqdCQ4": {
+        "kind": "youtube",
+        "video_id": "C73NPrqdCQ4",
+        "url": "https://www.youtube.com/watch?v=C73NPrqdCQ4",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/C73NPrqdCQ4/maxresdefault.jpg"
+      },
+      "youtube:Ne6g01Y9Dz0": {
+        "kind": "youtube",
+        "video_id": "Ne6g01Y9Dz0",
+        "url": "https://www.youtube.com/watch?v=Ne6g01Y9Dz0",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/Ne6g01Y9Dz0/maxresdefault.jpg"
+      }
+    }
+  },
+  "excerpt": "Our team built a controller that holds a F1TENTH car in a controlled drift (sliding sideways at 35–55°) while still following a path, using an EKF, learned vehicle model and GPU-based MPPI.",
+  "files": [
+    {
+      "name": "news-teaching-an-f1tenth-car-to-drift-cover.webp",
+      "bytes": 263490,
+      "width": 1600,
+      "height": 1416,
+      "type": "image/webp"
+    }
+  ],
+  "consent": {
+    "rights": true,
+    "at": "2026-12-16T19:15:13.839Z"
+  }
+}
